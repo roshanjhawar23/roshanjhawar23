@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi 👋 I'm Roshan Jhawar
 
-<!--
-**roshanjhawar23/roshanjhawar23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Engineering Student  
+🚀 Learning Frontend Development, AI & LLM Applications  
+🌱 Currently improving my skills in C++, Java, Python and Web Development  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Learning
+- Frontend Development
+- C++
+- Java
+- AI/LLM Applications
+- Git & GitHub
+
+---
+
+## 🛠 Tech Stack
+- HTML
+- CSS
+- JavaScript
+- C++
+- Java
+- Python
+- Git
+- GitHub
+
+---
+
+## 📌 Featured Projects
+- Portfolio Website
+- Frontend Projects
+- DSA Preparation
+- AI Projects
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/roshan-jhawar-9a0245312/
+- GitHub: https://github.com/roshanjhawar23
