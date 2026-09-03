@@ -1,90 +1,25 @@
-Roshan Jhawar
+# Roshan Jhawar
 
-Computer Science & Engineering Student | Software Engineering | AI/ML
+CSE student building AI-powered software systems — currently deepening Python, C++, data structures & algorithms, and full-stack engineering.
 
-I am a CSE student focused on building practical software and AI-powered applications.
-Currently strengthening my foundations in data structures and algorithms, Python, C++, and software engineering while working toward meaningful open-source contributions.
+## Selected Work
 
-Focus
+**SmartScreen Privacy System** — Real-time screen privacy tool that detects who's present and auto-dims/locks the screen when the authorized user steps away.
+Electron · React · Python (OpenCV, MediaPipe) → [Repository](https://github.com/roshanjhawar23/SmartScreen-Privacy-System)
 
-Software engineering and problem solving
+**Project Context** — AI-powered operational context intelligence platform.
+Python · AI/ML · application development → [Repository](https://github.com/roshanjhawar23/REPO_NAME)
 
-Data structures and algorithms
+<!-- Consider cutting this one, or add one specific technical detail that isn't "responsive and clean" -->
+**Responsive Landing Page** — Responsive frontend implementation focused on clean layout and cross-device presentation.
+HTML · CSS → [Repository](https://github.com/roshanjhawar23/REPO_NAME)
 
-AI/ML applications
+## Technical Focus
+**Actively used:** Python, JavaScript, HTML, CSS, Git/GitHub
+**Currently deepening:** C++, Java, data structures & algorithms, AI/ML applications, open-source development
 
-Full-stack and web development
+## Open Source
+Building toward meaningful open-source contribution — currently focused on understanding real codebases, fixing verified issues, writing tests, and submitting changes that are genuinely useful to maintainers.
 
-Open-source contribution
-
-Selected Work
-
-Project Context
-
-AI-powered operational context intelligence platform.
-
-Focus: Python, AI/ML, application development
-
-Repository
-
-SmartScreen Privacy System
-
-A web-based project focused on privacy-aware screen functionality.
-
-Focus: JavaScript, web development, privacy
-
-Repository
-
-Responsive Landing Page
-
-Responsive frontend implementation focused on clean layout and cross-device presentation.
-
-Focus: HTML, CSS, responsive design
-
-Repository
-
-Technical Focus
-
-Languages
-
-Python
-
-C++
-
-Java
-
-JavaScript
-
-Development
-
-HTML
-
-CSS
-
-Frontend development
-
-Git and GitHub
-
-Currently Deepening
-
-Data structures and algorithms
-
-Python
-
-Software engineering
-
-AI/ML applications
-
-Open-source development
-
-Open Source
-
-I am building toward meaningful open-source contributions, with an emphasis on understanding existing codebases, fixing real issues, writing tests, and contributing changes that are useful to maintainers and users.
-
-Connect
-
-GitHub: github.com/roshanjhawar23
-
-LinkedIn: linkedin.com/in/roshan-jhawar-9a0245312
-
-Build. Contribute. Improve.
+## Connect
+[LinkedIn](https://www.linkedin.com/in/roshan-jhawar-9a0245312/)
