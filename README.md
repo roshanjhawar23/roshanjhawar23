@@ -1,40 +1,90 @@
-# Hi 👋 I'm Roshan Jhawar
+Roshan Jhawar
 
-💻 Software Engineering Student  
-🚀 Learning Frontend Development, AI & LLM Applications  
-🌱 Currently improving my skills in C++, Java, Python and Web Development  
+Computer Science & Engineering Student | Software Engineering | AI/ML
 
----
+I am a CSE student focused on building practical software and AI-powered applications.
+Currently strengthening my foundations in data structures and algorithms, Python, C++, and software engineering while working toward meaningful open-source contributions.
 
-## 🚀 Currently Learning
-- Frontend Development
-- C++
-- Java
-- AI/LLM Applications
-- Git & GitHub
+Focus
 
----
+Software engineering and problem solving
 
-## 🛠 Tech Stack
-- HTML
-- CSS
-- JavaScript
-- C++
-- Java
-- Python
-- Git
-- GitHub
+Data structures and algorithms
 
----
+AI/ML applications
 
-## 📌 Featured Projects
-- Portfolio Website
-- Frontend Projects
-- DSA Preparation
-- AI Projects
+Full-stack and web development
 
----
+Open-source contribution
 
-## 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/roshan-jhawar-9a0245312/
-- GitHub: https://github.com/roshanjhawar23
+Selected Work
+
+Project Context
+
+AI-powered operational context intelligence platform.
+
+Focus: Python, AI/ML, application development
+
+Repository
+
+SmartScreen Privacy System
+
+A web-based project focused on privacy-aware screen functionality.
+
+Focus: JavaScript, web development, privacy
+
+Repository
+
+Responsive Landing Page
+
+Responsive frontend implementation focused on clean layout and cross-device presentation.
+
+Focus: HTML, CSS, responsive design
+
+Repository
+
+Technical Focus
+
+Languages
+
+Python
+
+C++
+
+Java
+
+JavaScript
+
+Development
+
+HTML
+
+CSS
+
+Frontend development
+
+Git and GitHub
+
+Currently Deepening
+
+Data structures and algorithms
+
+Python
+
+Software engineering
+
+AI/ML applications
+
+Open-source development
+
+Open Source
+
+I am building toward meaningful open-source contributions, with an emphasis on understanding existing codebases, fixing real issues, writing tests, and contributing changes that are useful to maintainers and users.
+
+Connect
+
+GitHub: github.com/roshanjhawar23
+
+LinkedIn: linkedin.com/in/roshan-jhawar-9a0245312
+
+Build. Contribute. Improve.
