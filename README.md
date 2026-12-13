@@ -1,55 +1,54 @@
-# Hi, I'm Roshan Jhawar
+<h1 align="center">Roshan Jhawar</h1>
+<p align="center">
+  <b>Backend &amp; cloud engineering student at VIT Chennai</b><br/>
+  I build systems that handle failure: queues that retry, infrastructure defined in code, and vision models that run on a plain CPU.
+</p>
 
-**B.Tech CSE student at VIT Chennai (2024–2028) building backend, cloud and AI systems.**
-I like projects that have real failure modes: queues that retry, infrastructure that is defined in code, and models that run on a plain CPU.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Roshan%20Jhawar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roshanjhawar)
-[![Email](https://img.shields.io/badge/Email-roshanjhawar23%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:roshanjhawar23@gmail.com)
-
----
-
-## Featured projects
-
-### [QueuePilot](https://github.com/roshanjhawar23/QueuePilot): serverless file processing with failure recovery
-Upload a CSV, text or JSON file; a Lambda worker processes it in the background and shows every attempt. Failures are retried with backoff, exhausted jobs land in a real SQS dead-letter queue, and you can retry with corrected parameters or redrive in bulk.
-`TypeScript` · `AWS Lambda` · `SQS` · `DynamoDB` · `S3` · `API Gateway` · `AWS SAM` · `React` · `Vitest`
-- Idempotent job submission, 5 MB upload limit enforced by S3 itself, errors classified so bad data fails fast and transient errors retry.
-- CloudWatch logs, custom metrics, a dashboard and 4 alarms; includes unit tests and a live end-to-end suite.
-
-### [CloudModX](https://github.com/roshanjhawar23/CloudModX): internal developer platform on AWS
-Register, version, deploy, roll back and audit software modules from one dashboard.
-`Python` · `FastAPI` · `PostgreSQL` · `React` · `Docker Compose` · `Terraform` · `AWS (VPC, EC2, RDS, S3, IAM, CloudWatch)` · `GitHub Actions`
-- Six-entity relational schema, full audit trail, rollback to the last good version.
-- Infrastructure provisioned with Terraform: VPC with public and private subnets, encrypted S3, RDS in private subnets, SSM access with no SSH.
-- CI pipeline, tests, issue and PR templates.
-
-### [SmartScreen Privacy System](https://github.com/roshanjhawar23/SmartScreen-Privacy-System): local-first screen privacy for Windows
-Recognises the owner by face and blurs or locks the screen when they walk away or a stranger looks on.
-`Electron` · `React` · `Node.js` · `Python` · `OpenCV (YuNet, SFace)`
-- Runs fully offline on CPU; the Electron UI and the Python vision service talk over IPC.
-- Fail-closed design (camera loss or backend crash hides the screen), DPAPI-encrypted face templates, CI and a Python test suite.
-
-### [Project_CONTEXT](https://github.com/roshanjhawar23/Project_CONTEXT): operational context engine for industrial safety
-Correlates sensor, permit, maintenance and shift data in a graph model so an incident can be explained, not just flagged.
-`Python` · `FastAPI` · `PostgreSQL` · `Neo4j` · `Docker` · `React + TypeScript`
+<p align="center">
+  <a href="https://www.linkedin.com/in/roshanjhawar"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:roshanjhawar23@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://img.shields.io/badge/Open%20to-2027%20internships-2ea44f" alt="Open to 2027 internships"/>
+</p>
 
 ---
 
-## Tech I work with
+## What I've built
 
-| | |
-|---|---|
-| **Languages** | Python, TypeScript / JavaScript, C++, SQL |
-| **Backend** | FastAPI, Node.js, REST APIs, SQLAlchemy, PostgreSQL, Neo4j, DynamoDB |
-| **Cloud & DevOps** | AWS (Lambda, SQS, S3, VPC, EC2, RDS, CloudWatch), Terraform, AWS SAM, Docker, GitHub Actions, Linux |
-| **Frontend / Desktop** | React, Electron |
-| **Vision** | OpenCV (face detection and recognition) |
+| Project | What it does | Stack |
+|---|---|---|
+| **[QueuePilot](https://github.com/roshanjhawar23/QueuePilot)** | Serverless file processing with failure recovery: retries with backoff, a real SQS dead-letter queue, one-click redrive, CloudWatch dashboard and alarms. | TypeScript, Lambda, SQS, DynamoDB, S3, API Gateway, AWS SAM, React |
+| **[CloudModX](https://github.com/roshanjhawar23/CloudModX)** | Internal developer platform: register, version, deploy, roll back and audit software modules. Infrastructure defined in Terraform. | FastAPI, PostgreSQL, React, Terraform, AWS (VPC, EC2, RDS, S3), GitHub Actions |
+| **[SmartScreen Privacy System](https://github.com/roshanjhawar23/SmartScreen-Privacy-System)** | Offline Windows app that recognises its owner by face and blurs or locks the screen when they leave or a stranger looks on. Fail-closed by design. | Electron, React, Python, OpenCV (YuNet, SFace) |
+| **[Project_CONTEXT](https://github.com/roshanjhawar23/Project_CONTEXT)** | Fuses sensor, permit, maintenance and shift data into PostgreSQL and a Neo4j graph so industrial incidents can be examined in context. | FastAPI, PostgreSQL, Neo4j, React, TypeScript |
 
-## Currently
+Each repo has an architecture overview, tests and CI, and states plainly what is and isn't built yet.
 
-- Deepening system design, data structures and algorithms.
-- Looking for **software engineering / backend / cloud internships (summer 2027)**.
+## How I work
 
-## Get in touch
+- **Design for failure first.** What happens when the camera disconnects, the Lambda times out, or the deploy artifact is missing?
+- **Infrastructure as code.** If I can't recreate it from a repo, I don't trust it.
+- **Say what's real.** READMEs describe what the code does today, with limitations listed.
 
-The fastest way is [LinkedIn](https://www.linkedin.com/in/roshanjhawar) or [email](mailto:roshanjhawar23@gmail.com).
+## Tech
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?logo=postgresql&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?logo=neo4j&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
+
+## Now
+
+- Looking for **software engineering, backend or cloud internships (summer 2027)**.
+- Strengthening system design, data structures and algorithms.
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/roshanjhawar) · [roshanjhawar23@gmail.com](mailto:roshanjhawar23@gmail.com)
